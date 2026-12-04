@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Pavel Guzhikov: operating partner for fast-growing and hard-tech companies</title>
-<meta name="description" content="Pavel Guzhikov, operating partner for fast-growing and hard-tech companies. He works like an owner, not an employee: takes the number that matters and answers for it, as interim CEO, COO or CPO. Two exits, founding team at Uzum. London.">
+<title>Pavel Guzhikov: founder, executive, builder, volunteer</title>
+<meta name="description" content="Pavel Guzhikov: four times a founder, interim CEO, COO or CPO for fast-growing and hard-tech companies, maker of apps and open public tools, and a volunteer for his community and mental health charities. London.">
 <link rel="canonical" href="https://guzh.uk/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://guzh.uk/">
 <meta property="og:site_name" content="Pavel Guzhikov">
-<meta property="og:title" content="Pavel Guzhikov: operating partner for fast-growing and hard-tech companies">
-<meta property="og:description" content="I work like an owner, not an employee: I take the number that matters and answer for it. Interim CEO, COO or CPO. London.">
+<meta property="og:title" content="Pavel Guzhikov: founder, executive, builder, volunteer">
+<meta property="og:description" content="Make the numbers visible, then make them move. Founder, executive, builder and volunteer, in London.">
 <meta property="og:image" content="https://guzh.uk/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Pavel Guzhikov: operating partner for fast-growing and hard-tech companies.">
+<meta property="og:image:alt" content="Pavel Guzhikov: make the numbers visible, then make them move.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pavel Guzhikov: operating partner for fast-growing and hard-tech companies">
-<meta name="twitter:description" content="I work like an owner, not an employee: I take the number that matters and answer for it. Interim CEO, COO or CPO. London.">
+<meta name="twitter:title" content="Pavel Guzhikov: founder, executive, builder, volunteer">
+<meta name="twitter:description" content="Make the numbers visible, then make them move. Founder, executive, builder and volunteer, in London.">
 <meta name="twitter:image" content="https://guzh.uk/assets/og.png">
 
 <!-- What search engines and AI answers read about this page and Pavel. Person.sameAs is the
@@ -48,7 +48,7 @@
       "@type": "ProfilePage",
       "@id": "https://guzh.uk/",
       "url": "https://guzh.uk/",
-      "name": "Pavel Guzhikov: operating partner for fast-growing and hard-tech companies",
+      "name": "Pavel Guzhikov: founder, executive, builder, volunteer",
       "isPartOf": {
         "@id": "https://guzh.uk/#website"
       },
@@ -64,8 +64,8 @@
       "url": "https://guzh.uk/",
       "image": "https://guzh.uk/assets/pavel-web.png",
       "email": "mailto:pavel@guzh.uk",
-      "jobTitle": "Operating partner",
-      "description": "Operating partner for fast-growing and hard-tech companies: works like an owner, takes the number that matters and answers for it, as interim CEO, COO or CPO. Two exits; founding team at Uzum, Uzbekistan's first unicorn.",
+      "jobTitle": ["Founder", "Interim executive"],
+      "description": "Founder, executive, builder and volunteer. Four companies, two sold; founding team at Uzum, Uzbekistan's first unicorn. Interim CEO, COO or CPO for fast-growing and hard-tech companies. Makes apps and open tools that show where public money goes, and volunteers locally and for mental health charities.",
       "homeLocation": {
         "@type": "Place",
         "name": "London, United Kingdom"
@@ -513,7 +513,10 @@ img{max-width:100%}
   transition:opacity 160ms ease;
 }
 .cta-primary:hover{opacity:.88}
-.body-copy{margin:0;max-width:58ch;font-size:16.5px;line-height:1.72;color:var(--ink-2);text-wrap:pretty}
+.roles{margin:0;max-width:62ch;border-top:1px solid var(--rule);padding-top:20px;display:flex;flex-direction:column;gap:14px}
+.roles div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px}
+.roles dt{font-weight:500;font-size:16.5px;line-height:1.6;color:var(--ink)}
+.roles dd{margin:0;font-size:16.5px;line-height:1.6;color:var(--ink-2);text-wrap:pretty}
 
 .portrait{margin:0;position:relative}
 .portrait picture{display:block}
@@ -659,17 +662,15 @@ img{max-width:100%}
      counts an element towards LCP only once it is visible, so fading it in from 0 put LCP at the
      end of the animation. Everything below still rises and fades. */
   @keyframes lift{from{transform:translateY(14px)}to{transform:none}}
-  .masthead,.hero h1,.lead,.body-copy,.portrait,.care,.blocks,.projects,.contact{
+  .masthead,.hero h1,.lead,.roles,.portrait,.care,.blocks,.projects,.contact{
     animation:rise 620ms cubic-bezier(.22,.68,.28,1) both;
   }
-  .hero h1,.lead,.body-copy,.portrait{animation-name:lift}
+  .hero h1,.lead,.roles,.portrait{animation-name:lift}
   .masthead{animation-delay:0ms}
   .hero h1{animation-delay:70ms}
   .portrait{animation-delay:130ms}
   .lead{animation-delay:160ms}
-  .hero-text .body-copy:nth-of-type(1){animation-delay:220ms}
-  .hero-text .body-copy:nth-of-type(2){animation-delay:270ms}
-  .hero-text .body-copy:nth-of-type(3){animation-delay:320ms}
+  .roles{animation-delay:220ms}
   .care{animation-delay:370ms}
   .blocks{animation-delay:420ms}
   .projects{animation-delay:470ms}
@@ -686,8 +687,8 @@ img{max-width:100%}
   .hero h1{order:1;margin-bottom:30px}
   .portrait{order:2;max-width:190px;margin-bottom:34px}
   .lead{order:3;margin-bottom:28px}
-  .body-copy{order:4;margin-bottom:22px}
-  .body-copy:last-of-type{margin-bottom:0}
+  .roles{order:4}
+  .roles div{grid-template-columns:minmax(0,1fr);gap:2px}
   .hero-cta{order:5;margin-top:28px}
   .care{margin-top:88px}
   .care-list{grid-template-columns:minmax(0,1fr);row-gap:22px}
@@ -712,7 +713,7 @@ img{max-width:100%}
 }
 </style>
 <!-- BEGIN tools/seo.py: dateModified and breadcrumbs from sitemap.xml; run it, don't edit this -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "@id": "https://guzh.uk/", "url": "https://guzh.uk/", "dateModified": "2026-11-25"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "@id": "https://guzh.uk/", "url": "https://guzh.uk/", "dateModified": "2026-12-04"}</script>
 <!-- END tools/seo.py -->
 </head>
 
@@ -752,13 +753,16 @@ img{max-width:100%}
   <main>
     <section class="hero">
       <div class="hero-text">
-        <h1>Operating partner for fast&#8209;growing and hard&#8209;tech companies.</h1>
+        <h1>Make the numbers visible, then make them move.</h1>
 
-        <p class="lead">I work like an owner, not an employee. We agree on the one or two numbers that matter, I take them as mine, and I answer for them. I&rsquo;m happy to have skin in the game.</p>
+        <p class="lead">That is the thread through everything I do.</p>
 
-        <p class="body-copy">Which seat that is depends on what&rsquo;s broken: operations, product or go&#8209;to&#8209;market. I come in as interim CEO, COO or CPO, two or three days a week or full&nbsp;time, and I fix processes, hire, or rebuild the back office with AI, whatever the number needs.</p>
-
-        <p class="body-copy">I read the code and I read the P&amp;L. I go to the warehouse and the call centre before I look at the dashboard, because the dashboard is downstream of things nobody wrote down.</p>
+        <dl class="roles">
+          <div><dt>Founder</dt><dd>Four companies, two sold, and a bank built from zero on the founding team at Uzum.</dd></div>
+          <div><dt>Executive</dt><dd>Interim CEO, COO or CPO for companies that grow fast or build hard things. I take the number that matters as mine and answer for it.</dd></div>
+          <div><dt>Builder</dt><dd>Apps and tools I make by hand, from a weather app to a party game.</dd></div>
+          <div><dt>Volunteer</dt><dd>Local community work, support for mental health charities, and open tools that show where public money goes, from Whitehall to my own council.</dd></div>
+        </dl>
 
         <p class="hero-cta">
           <a class="cta-primary" href="https://calendar.app.google/RG3g5WzxB3y9tXu39" target="_blank" rel="noopener noreferrer">Book 30 minutes</a>

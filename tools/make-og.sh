@@ -47,15 +47,15 @@ magick -size 1200x630 xc:'#F1EFE9' \
   "$TMP/mark.png" -geometry +66+505 -composite \
   -font "$FONT" -gravity NorthWest \
   -fill '#171613' -stroke '#171613' -strokewidth 0.55 -pointsize 56 \
-  -annotate +72+96 'Operating partner for' \
-  -annotate +72+160 'fast-growing and' \
-  -annotate +72+224 'hard-tech companies.' \
+  -annotate +72+96 'Make the numbers' \
+  -annotate +72+160 'visible, then make' \
+  -annotate +72+224 'them move.' \
   -stroke none \
   -gravity None -fill '#1F3BC4' -draw 'rectangle 72,318 136,321' \
   -gravity NorthWest \
   -fill '#544F46' -pointsize 21 \
-  -annotate +72+352 'I work like an owner, not an employee:' \
-  -annotate +72+386 'I take the number that matters and answer for it.' \
+  -annotate +72+352 'Founder, executive, builder, volunteer.' \
+  -annotate +72+386 'One thread through all of it.' \
   -fill '#8B857A' -pointsize 19 \
   -annotate +119+520 'Pavel Guzhikov, London, guzh.uk' \
   assets/og.png
