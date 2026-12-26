@@ -245,7 +245,7 @@ pre{background:var(--paper-lift);border:1px solid var(--rule);border-radius:8px;
 pre code{background:none;border:0;padding:0;font-size:inherit;overflow-wrap:normal}
 </style>
 <!-- BEGIN tools/seo.py: dateModified and breadcrumbs from sitemap.xml; run it, don't edit this -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://guzh.uk/weather/support/", "url": "https://guzh.uk/weather/support/", "dateModified": "2026-10-18", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pavel Guzhikov", "item": "https://guzh.uk/"}, {"@type": "ListItem", "position": 2, "name": "Always Weather help", "item": "https://guzh.uk/weather/support/"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://guzh.uk/weather/support/", "url": "https://guzh.uk/weather/support/", "dateModified": "2026-12-26", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pavel Guzhikov", "item": "https://guzh.uk/"}, {"@type": "ListItem", "position": 2, "name": "Always Weather help", "item": "https://guzh.uk/weather/support/"}]}}</script>
 <!-- END tools/seo.py -->
 </head>
 
@@ -307,7 +307,9 @@ pre code{background:none;border:0;padding:0;font-size:inherit;overflow-wrap:norm
       Purchases belong to your Google or Apple account. Install it from the same account on the new phone and you won’t pay again. Your settings and saved places return through your phone’s own backup when you restore it on the new phone.</p>
     <h2>On Linux (Omarchy)</h2>
     <p><strong>How do I install it?</strong><br>
-      Run the command on <a href="https://alwaysweather.uk/#linux" rel="noopener">the Always Weather page</a> in a terminal: it installs the app with pacman, which adds Java 21 if it isn’t there. Then open Always Weather from Omarchy’s launcher. For a new version, run the page’s command again. It’s free on Linux.</p>
+      Run the two commands on <a href="https://alwaysweather.uk/#linux" rel="noopener">the Always Weather page</a> in a terminal. The first adds our signed package repository, once; the second installs the app with pacman, which adds Java 21 if it isn’t there. Then open Always Weather from Omarchy’s launcher. It’s free on Linux.</p>
+    <p><strong>How do I update it?</strong><br>
+      With everything else: <code>omarchy update</code>, or <code>sudo pacman -Syu</code> on other Arch systems. If you installed it from a downloaded file, run the page’s first command once, and it updates that way from then on.</p>
     <p><strong>Where does it get my location?</strong><br>
       Linux gives apps no location of its own. “Use my location” takes the place set in Omarchy’s weather or, if there isn’t one, a rough place from your internet connection, usually your town. With a place set in Omarchy, choose between the two in Settings → Places → Your location.</p>
     <p><strong>It shows the wrong town.</strong><br>
